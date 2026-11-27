@@ -1,0 +1,2702 @@
+[
+  {
+    "name": "001.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.446,
+      0.446,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 198,
+    "lesion_ml": 0.2,
+    "hu_p05": 30.0,
+    "hu_median": 46.0,
+    "hu_p95": 62.1,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "002.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 5624,
+    "lesion_ml": 6.7,
+    "hu_p05": 28.0,
+    "hu_median": 45.0,
+    "hu_p95": 66.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "003.nii.gz",
+    "shape": [
+      512,
+      512,
+      34
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 34,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2378,
+    "lesion_ml": 2.83,
+    "hu_p05": 30.0,
+    "hu_median": 40.0,
+    "hu_p95": 49.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "004.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 8279,
+    "lesion_ml": 7.65,
+    "hu_p05": 36.0,
+    "hu_median": 58.0,
+    "hu_p95": 84.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "005.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1419,
+    "lesion_ml": 1.69,
+    "hu_p05": 20.0,
+    "hu_median": 33.0,
+    "hu_p95": 47.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "006.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.456,
+      0.456,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 18016,
+    "lesion_ml": 18.73,
+    "hu_p05": 33.0,
+    "hu_median": 58.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "007.nii.gz",
+    "shape": [
+      512,
+      512,
+      34
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 34,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 8255,
+    "lesion_ml": 7.63,
+    "hu_p05": 28.0,
+    "hu_median": 53.0,
+    "hu_p95": 81.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0018
+  },
+  {
+    "name": "008.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.5,
+      0.5,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1325,
+    "lesion_ml": 1.66,
+    "hu_p05": 33.0,
+    "hu_median": 63.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "009.nii.gz",
+    "shape": [
+      512,
+      512,
+      36
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.459,
+      0.459,
+      5.0
+    ],
+    "n_slices": 36,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 7499,
+    "lesion_ml": 7.9,
+    "hu_p05": 31.0,
+    "hu_median": 55.0,
+    "hu_p95": 71.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "010.nii.gz",
+    "shape": [
+      512,
+      512,
+      33
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.461,
+      0.461,
+      5.0
+    ],
+    "n_slices": 33,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2176,
+    "lesion_ml": 2.31,
+    "hu_p05": 16.0,
+    "hu_median": 39.0,
+    "hu_p95": 51.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "011.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 15337,
+    "lesion_ml": 18.26,
+    "hu_p05": 30.0,
+    "hu_median": 55.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "012.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.457,
+      0.457,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1146,
+    "lesion_ml": 1.2,
+    "hu_p05": 37.0,
+    "hu_median": 53.0,
+    "hu_p95": 66.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "013.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.382,
+      0.382,
+      4.643
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 82741,
+    "lesion_ml": 56.19,
+    "hu_p05": 33.0,
+    "hu_median": 61.0,
+    "hu_p95": 82.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "014.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.377,
+      0.377,
+      4.973
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 6615,
+    "lesion_ml": 4.67,
+    "hu_p05": 32.0,
+    "hu_median": 48.0,
+    "hu_p95": 63.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "015.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 10270,
+    "lesion_ml": 12.24,
+    "hu_p05": 26.0,
+    "hu_median": 37.0,
+    "hu_p95": 49.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "016.nii.gz",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 27,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 10889,
+    "lesion_ml": 10.02,
+    "hu_p05": 45.0,
+    "hu_median": 77.0,
+    "hu_p95": 88.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "017.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.517,
+      0.517,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 9182,
+    "lesion_ml": 12.27,
+    "hu_p05": 43.0,
+    "hu_median": 67.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "018.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.418,
+      0.418,
+      5.053
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 9347,
+    "lesion_ml": 8.24,
+    "hu_p05": 32.0,
+    "hu_median": 53.0,
+    "hu_p95": 80.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0002
+  },
+  {
+    "name": "019.nii.gz",
+    "shape": [
+      512,
+      512,
+      35
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.507,
+      0.507,
+      5.0
+    ],
+    "n_slices": 35,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 44665,
+    "lesion_ml": 57.41,
+    "hu_p05": 33.0,
+    "hu_median": 65.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "020.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 36289,
+    "lesion_ml": 33.39,
+    "hu_p05": 41.0,
+    "hu_median": 72.0,
+    "hu_p95": 85.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "021.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 11512,
+    "lesion_ml": 10.59,
+    "hu_p05": 32.0,
+    "hu_median": 49.0,
+    "hu_p95": 64.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "022.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 19011,
+    "lesion_ml": 17.49,
+    "hu_p05": 34.0,
+    "hu_median": 55.0,
+    "hu_p95": 81.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "023.nii.gz",
+    "shape": [
+      512,
+      512,
+      24
+    ],
+    "affine_match": true,
+    "axcodes": "PRS",
+    "spacing": [
+      0.397,
+      0.397,
+      5.435
+    ],
+    "n_slices": 24,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 131936,
+    "lesion_ml": 113.05,
+    "hu_p05": 47.0,
+    "hu_median": 75.0,
+    "hu_p95": 91.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "024.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3899,
+    "lesion_ml": 3.59,
+    "hu_p05": 20.0,
+    "hu_median": 49.0,
+    "hu_p95": 113.1,
+    "frac_air": 0.0,
+    "frac_bone": 0.0049
+  },
+  {
+    "name": "025.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 23090,
+    "lesion_ml": 21.25,
+    "hu_p05": 40.0,
+    "hu_median": 65.0,
+    "hu_p95": 84.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "026.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.439,
+      0.439,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 31751,
+    "lesion_ml": 30.6,
+    "hu_p05": 26.0,
+    "hu_median": 54.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "027.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.454,
+      0.454,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2280,
+    "lesion_ml": 2.35,
+    "hu_p05": 40.0,
+    "hu_median": 62.0,
+    "hu_p95": 75.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "028.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.425,
+      0.425,
+      4.419
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 35454,
+    "lesion_ml": 28.3,
+    "hu_p05": 35.0,
+    "hu_median": 63.0,
+    "hu_p95": 86.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "029.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2007,
+    "lesion_ml": 2.39,
+    "hu_p05": 28.0,
+    "hu_median": 55.0,
+    "hu_p95": 71.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "030.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.456,
+      0.456,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3771,
+    "lesion_ml": 3.92,
+    "hu_p05": 31.0,
+    "hu_median": 62.0,
+    "hu_p95": 78.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "031.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "ALS",
+    "spacing": [
+      0.371,
+      0.371,
+      4.397
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 35060,
+    "lesion_ml": 21.22,
+    "hu_p05": 39.0,
+    "hu_median": 65.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "032.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.441,
+      0.441,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3094,
+    "lesion_ml": 3.01,
+    "hu_p05": 37.0,
+    "hu_median": 57.0,
+    "hu_p95": 75.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "033.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.413,
+      0.413,
+      4.622
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 107192,
+    "lesion_ml": 84.54,
+    "hu_p05": 40.0,
+    "hu_median": 61.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "034.nii.gz",
+    "shape": [
+      512,
+      512,
+      36
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 36,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 572,
+    "lesion_ml": 0.68,
+    "hu_p05": 27.0,
+    "hu_median": 47.0,
+    "hu_p95": 67.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "035.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.406,
+      0.406,
+      4.672
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 55732,
+    "lesion_ml": 43.0,
+    "hu_p05": 39.0,
+    "hu_median": 65.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "036.nii.gz",
+    "shape": [
+      512,
+      512,
+      25
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.421,
+      0.421,
+      5.029
+    ],
+    "n_slices": 25,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 22087,
+    "lesion_ml": 19.68,
+    "hu_p05": 37.0,
+    "hu_median": 54.0,
+    "hu_p95": 75.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "037.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.461,
+      0.461,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 29941,
+    "lesion_ml": 31.82,
+    "hu_p05": 36.0,
+    "hu_median": 68.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "038.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 5450,
+    "lesion_ml": 5.97,
+    "hu_p05": 36.0,
+    "hu_median": 52.0,
+    "hu_p95": 72.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "039.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 22541,
+    "lesion_ml": 24.69,
+    "hu_p05": 31.0,
+    "hu_median": 59.0,
+    "hu_p95": 76.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "040.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 11611,
+    "lesion_ml": 10.68,
+    "hu_p05": 31.0,
+    "hu_median": 60.0,
+    "hu_p95": 81.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "041.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3767,
+    "lesion_ml": 3.48,
+    "hu_p05": 16.0,
+    "hu_median": 38.0,
+    "hu_p95": 56.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "042.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      4.828
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 12418,
+    "lesion_ml": 14.28,
+    "hu_p05": 30.0,
+    "hu_median": 46.0,
+    "hu_p95": 61.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "043.nii.gz",
+    "shape": [
+      512,
+      512,
+      33
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 33,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 32810,
+    "lesion_ml": 39.11,
+    "hu_p05": 30.0,
+    "hu_median": 53.0,
+    "hu_p95": 69.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "044.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.476,
+      0.476,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 21647,
+    "lesion_ml": 24.52,
+    "hu_p05": 31.0,
+    "hu_median": 54.0,
+    "hu_p95": 70.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "045.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.454,
+      0.454,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 14954,
+    "lesion_ml": 15.41,
+    "hu_p05": 38.0,
+    "hu_median": 67.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "046.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.441,
+      0.441,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1393,
+    "lesion_ml": 1.35,
+    "hu_p05": 36.0,
+    "hu_median": 52.0,
+    "hu_p95": 68.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "047.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 68344,
+    "lesion_ml": 81.47,
+    "hu_p05": 21.0,
+    "hu_median": 40.0,
+    "hu_p95": 67.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "048.nii.gz",
+    "shape": [
+      512,
+      512,
+      24
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.411,
+      0.411,
+      5.101
+    ],
+    "n_slices": 24,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 11806,
+    "lesion_ml": 10.17,
+    "hu_p05": 33.0,
+    "hu_median": 61.0,
+    "hu_p95": 78.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "049.nii.gz",
+    "shape": [
+      512,
+      512,
+      33
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.412,
+      0.412,
+      5.0
+    ],
+    "n_slices": 33,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 33808,
+    "lesion_ml": 28.71,
+    "hu_p05": 29.0,
+    "hu_median": 51.0,
+    "hu_p95": 63.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "050.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 721,
+    "lesion_ml": 0.86,
+    "hu_p05": 29.0,
+    "hu_median": 51.0,
+    "hu_p95": 68.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "051.nii.gz",
+    "shape": [
+      512,
+      512,
+      26
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 26,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 4404,
+    "lesion_ml": 4.07,
+    "hu_p05": 33.0,
+    "hu_median": 60.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "052.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 91656,
+    "lesion_ml": 109.14,
+    "hu_p05": 26.0,
+    "hu_median": 45.0,
+    "hu_p95": 72.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0042
+  },
+  {
+    "name": "053.nii.gz",
+    "shape": [
+      512,
+      512,
+      35
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.482,
+      0.482,
+      5.0
+    ],
+    "n_slices": 35,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3671,
+    "lesion_ml": 4.26,
+    "hu_p05": 36.0,
+    "hu_median": 47.0,
+    "hu_p95": 60.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "054.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1734,
+    "lesion_ml": 2.06,
+    "hu_p05": 31.0,
+    "hu_median": 44.0,
+    "hu_p95": 65.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "055.nii.gz",
+    "shape": [
+      512,
+      512,
+      33
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.544,
+      0.544,
+      5.0
+    ],
+    "n_slices": 33,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2815,
+    "lesion_ml": 4.17,
+    "hu_p05": 30.0,
+    "hu_median": 54.0,
+    "hu_p95": 71.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "056.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.412,
+      0.412,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 10394,
+    "lesion_ml": 8.82,
+    "hu_p05": 38.0,
+    "hu_median": 69.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "057.nii.gz",
+    "shape": [
+      512,
+      512,
+      34
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.476,
+      0.476,
+      5.0
+    ],
+    "n_slices": 34,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 6074,
+    "lesion_ml": 6.88,
+    "hu_p05": 40.0,
+    "hu_median": 60.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "058.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1800,
+    "lesion_ml": 1.66,
+    "hu_p05": 35.0,
+    "hu_median": 62.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "059.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 3220,
+    "lesion_ml": 3.84,
+    "hu_p05": 29.0,
+    "hu_median": 53.0,
+    "hu_p95": 68.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "060.nii.gz",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 27,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 28709,
+    "lesion_ml": 26.42,
+    "hu_p05": 38.0,
+    "hu_median": 54.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0005
+  },
+  {
+    "name": "061.nii.gz",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 27,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 17064,
+    "lesion_ml": 15.78,
+    "hu_p05": 37.0,
+    "hu_median": 63.0,
+    "hu_p95": 79.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "062.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 114555,
+    "lesion_ml": 136.4,
+    "hu_p05": 30.0,
+    "hu_median": 60.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "063.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 42999,
+    "lesion_ml": 39.75,
+    "hu_p05": 33.0,
+    "hu_median": 54.0,
+    "hu_p95": 76.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "064.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.404,
+      0.404,
+      4.464
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 134617,
+    "lesion_ml": 97.94,
+    "hu_p05": 44.0,
+    "hu_median": 70.0,
+    "hu_p95": 85.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "065.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 5480,
+    "lesion_ml": 5.07,
+    "hu_p05": 35.0,
+    "hu_median": 59.0,
+    "hu_p95": 80.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "066.nii.gz",
+    "shape": [
+      512,
+      512,
+      34
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.446,
+      0.446,
+      5.0
+    ],
+    "n_slices": 34,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1575,
+    "lesion_ml": 1.57,
+    "hu_p05": 47.0,
+    "hu_median": 62.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "067.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.41,
+      0.41,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 9235,
+    "lesion_ml": 7.76,
+    "hu_p05": 29.0,
+    "hu_median": 52.0,
+    "hu_p95": 77.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "068.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 33172,
+    "lesion_ml": 30.67,
+    "hu_p05": 38.0,
+    "hu_median": 62.0,
+    "hu_p95": 76.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "069.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.5,
+      0.5,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1562,
+    "lesion_ml": 1.95,
+    "hu_p05": 28.0,
+    "hu_median": 43.0,
+    "hu_p95": 65.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "070.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2205,
+    "lesion_ml": 2.63,
+    "hu_p05": 27.0,
+    "hu_median": 41.0,
+    "hu_p95": 56.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "071.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.463,
+      0.463,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2843,
+    "lesion_ml": 3.05,
+    "hu_p05": 36.0,
+    "hu_median": 51.0,
+    "hu_p95": 72.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "072.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 63192,
+    "lesion_ml": 69.2,
+    "hu_p05": 30.0,
+    "hu_median": 57.0,
+    "hu_p95": 72.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "073.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.451,
+      0.451,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 94088,
+    "lesion_ml": 95.69,
+    "hu_p05": 28.0,
+    "hu_median": 55.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "074.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.471,
+      0.471,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 22140,
+    "lesion_ml": 24.56,
+    "hu_p05": 27.0,
+    "hu_median": 61.0,
+    "hu_p95": 78.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "075.nii.gz",
+    "shape": [
+      512,
+      512,
+      26
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.42,
+      0.42,
+      5.0
+    ],
+    "n_slices": 26,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 67852,
+    "lesion_ml": 59.86,
+    "hu_p05": 31.0,
+    "hu_median": 66.0,
+    "hu_p95": 81.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "076.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2202,
+    "lesion_ml": 2.03,
+    "hu_p05": 37.1,
+    "hu_median": 51.0,
+    "hu_p95": 67.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "077.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 161809,
+    "lesion_ml": 149.59,
+    "hu_p05": 11.0,
+    "hu_median": 50.0,
+    "hu_p95": 74.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0001
+  },
+  {
+    "name": "078.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 4366,
+    "lesion_ml": 4.78,
+    "hu_p05": 31.0,
+    "hu_median": 55.0,
+    "hu_p95": 69.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "079.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 11550,
+    "lesion_ml": 10.68,
+    "hu_p05": 36.0,
+    "hu_median": 61.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "080.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 23090,
+    "lesion_ml": 21.25,
+    "hu_p05": 40.0,
+    "hu_median": 65.0,
+    "hu_p95": 84.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "081.nii.gz",
+    "shape": [
+      512,
+      512,
+      29
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.451,
+      0.451,
+      4.464
+    ],
+    "n_slices": 29,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 99039,
+    "lesion_ml": 89.93,
+    "hu_p05": 32.0,
+    "hu_median": 61.0,
+    "hu_p95": 75.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "082.nii.gz",
+    "shape": [
+      512,
+      512,
+      33
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.45,
+      0.45,
+      5.0
+    ],
+    "n_slices": 33,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 13596,
+    "lesion_ml": 13.77,
+    "hu_p05": 34.0,
+    "hu_median": 60.0,
+    "hu_p95": 75.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "083.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.599,
+      0.599,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 7713,
+    "lesion_ml": 13.84,
+    "hu_p05": 40.0,
+    "hu_median": 61.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "084.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 2596,
+    "lesion_ml": 2.84,
+    "hu_p05": 41.0,
+    "hu_median": 56.0,
+    "hu_p95": 80.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "085.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 14858,
+    "lesion_ml": 16.27,
+    "hu_p05": 39.0,
+    "hu_median": 62.0,
+    "hu_p95": 86.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "086.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.379,
+      0.379,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 32272,
+    "lesion_ml": 23.18,
+    "hu_p05": 36.0,
+    "hu_median": 60.0,
+    "hu_p95": 80.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "087.nii.gz",
+    "shape": [
+      512,
+      512,
+      27
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.395,
+      0.395,
+      5.0
+    ],
+    "n_slices": 27,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 11561,
+    "lesion_ml": 9.02,
+    "hu_p05": 40.0,
+    "hu_median": 52.0,
+    "hu_p95": 64.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "088.nii.gz",
+    "shape": [
+      512,
+      512,
+      40
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 40,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 4561,
+    "lesion_ml": 5.44,
+    "hu_p05": 22.0,
+    "hu_median": 41.0,
+    "hu_p95": 60.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "089.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 6921,
+    "lesion_ml": 8.24,
+    "hu_p05": 31.0,
+    "hu_median": 52.0,
+    "hu_p95": 70.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "090.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.451,
+      0.451,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 15299,
+    "lesion_ml": 15.56,
+    "hu_p05": 34.0,
+    "hu_median": 54.0,
+    "hu_p95": 73.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "091.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 800,
+    "lesion_ml": 0.95,
+    "hu_p05": 47.0,
+    "hu_median": 61.5,
+    "hu_p95": 78.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "092.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 7602,
+    "lesion_ml": 7.0,
+    "hu_p05": 31.0,
+    "hu_median": 55.0,
+    "hu_p95": 76.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "093.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 50697,
+    "lesion_ml": 46.87,
+    "hu_p05": 30.0,
+    "hu_median": 60.0,
+    "hu_p95": 83.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "094.nii.gz",
+    "shape": [
+      512,
+      512,
+      25
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ],
+    "n_slices": 25,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 132,
+    "lesion_ml": 0.12,
+    "hu_p05": 46.0,
+    "hu_median": 60.0,
+    "hu_p95": 73.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "095.nii.gz",
+    "shape": [
+      512,
+      512,
+      34
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      4.848
+    ],
+    "n_slices": 34,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 104486,
+    "lesion_ml": 120.64,
+    "hu_p05": 16.0,
+    "hu_median": 47.0,
+    "hu_p95": 72.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0004
+  },
+  {
+    "name": "096.nii.gz",
+    "shape": [
+      512,
+      512,
+      32
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.483,
+      0.483,
+      5.0
+    ],
+    "n_slices": 32,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 1300,
+    "lesion_ml": 1.52,
+    "hu_p05": 46.0,
+    "hu_median": 58.0,
+    "hu_p95": 73.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "097.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.402,
+      0.402,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 29437,
+    "lesion_ml": 23.79,
+    "hu_p05": 35.0,
+    "hu_median": 51.0,
+    "hu_p95": 64.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "098.nii.gz",
+    "shape": [
+      512,
+      512,
+      28
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ],
+    "n_slices": 28,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 35229,
+    "lesion_ml": 42.0,
+    "hu_p05": 12.0,
+    "hu_median": 23.0,
+    "hu_p95": 60.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0001
+  },
+  {
+    "name": "099.nii.gz",
+    "shape": [
+      512,
+      512,
+      31
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.512,
+      0.512,
+      5.0
+    ],
+    "n_slices": 31,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 49729,
+    "lesion_ml": 65.18,
+    "hu_p05": 32.0,
+    "hu_median": 59.0,
+    "hu_p95": 82.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  },
+  {
+    "name": "100.nii.gz",
+    "shape": [
+      512,
+      512,
+      30
+    ],
+    "affine_match": true,
+    "axcodes": "LPS",
+    "spacing": [
+      0.434,
+      0.434,
+      5.0
+    ],
+    "n_slices": 30,
+    "label_values": [
+      0,
+      1
+    ],
+    "lesion_voxels": 116744,
+    "lesion_ml": 109.95,
+    "hu_p05": 38.0,
+    "hu_median": 63.0,
+    "hu_p95": 81.0,
+    "frac_air": 0.0,
+    "frac_bone": 0.0
+  }
+]

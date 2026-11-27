@@ -1,0 +1,346 @@
+{
+    "foreground_mean": {
+        "Dice": 0.7073757544838999,
+        "FN": 6185.5,
+        "FP": 1985.7,
+        "IoU": 0.5847651282823583,
+        "TN": 7672201.3,
+        "TP": 13553.9,
+        "n_pred": 15539.6,
+        "n_ref": 19739.4
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.7073757544838999,
+            "FN": 6185.5,
+            "FP": 1985.7,
+            "IoU": 0.5847651282823583,
+            "TN": 7672201.3,
+            "TP": 13553.9,
+            "n_pred": 15539.6,
+            "n_ref": 19739.4
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5661657779932138,
+                    "FN": 835,
+                    "FP": 60,
+                    "IoU": 0.39486139283299526,
+                    "TN": 7338553,
+                    "TP": 584,
+                    "n_pred": 644,
+                    "n_ref": 1419
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_005.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_005.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.21623672230652505,
+                    "FN": 1891,
+                    "FP": 175,
+                    "IoU": 0.12122501063377286,
+                    "TN": 8648401,
+                    "TP": 285,
+                    "n_pred": 460,
+                    "n_ref": 2176
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_010.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_010.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8226160337552743,
+                    "FN": 1741,
+                    "FP": 361,
+                    "IoU": 0.6986811926605505,
+                    "TN": 7595200,
+                    "TP": 4874,
+                    "n_pred": 5235,
+                    "n_ref": 6615
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_014.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_014.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7586206896551724,
+                    "FN": 4285,
+                    "FP": 314,
+                    "IoU": 0.6111111111111112,
+                    "TN": 7328206,
+                    "TP": 7227,
+                    "n_pred": 7541,
+                    "n_ref": 11512
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_021.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_021.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8877707658195463,
+                    "FN": 5726,
+                    "FP": 854,
+                    "IoU": 0.7981904615856463,
+                    "TN": 7307427,
+                    "TP": 26025,
+                    "n_pred": 26879,
+                    "n_ref": 31751
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_026.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_026.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8889493739793141,
+                    "FN": 374,
+                    "FP": 34,
+                    "IoU": 0.8000979911807937,
+                    "TN": 7337991,
+                    "TP": 1633,
+                    "n_pred": 1667,
+                    "n_ref": 2007
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_029.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_029.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5426195426195426,
+                    "FN": 311,
+                    "FP": 129,
+                    "IoU": 0.3723252496433666,
+                    "TN": 9436483,
+                    "TP": 261,
+                    "n_pred": 390,
+                    "n_ref": 572
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_034.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_034.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7428609584010327,
+                    "FN": 5399,
+                    "FP": 6154,
+                    "IoU": 0.590913919478772,
+                    "TN": 6525359,
+                    "TP": 16688,
+                    "n_pred": 22842,
+                    "n_ref": 22087
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_036.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_036.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7163041752659153,
+                    "FN": 1511,
+                    "FP": 276,
+                    "IoU": 0.5580014840465001,
+                    "TN": 7860277,
+                    "TP": 2256,
+                    "n_pred": 2532,
+                    "n_ref": 3767
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_041.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_041.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8634971255927154,
+                    "FN": 1943,
+                    "FP": 7816,
+                    "IoU": 0.7597843745384729,
+                    "TN": 8610126,
+                    "TP": 30867,
+                    "n_pred": 38683,
+                    "n_ref": 32810
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_043.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_043.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6742567994939912,
+                    "FN": 188,
+                    "FP": 327,
+                    "IoU": 0.5085877862595419,
+                    "TN": 7338984,
+                    "TP": 533,
+                    "n_pred": 860,
+                    "n_ref": 721
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_050.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_050.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.16352382600003845,
+                    "FN": 83149,
+                    "FP": 3883,
+                    "IoU": 0.08904217125990434,
+                    "TN": 7244493,
+                    "TP": 8507,
+                    "n_pred": 12390,
+                    "n_ref": 91656
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_052.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_052.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9250916710319539,
+                    "FN": 1170,
+                    "FP": 1404,
+                    "IoU": 0.8606237816764133,
+                    "TN": 7059420,
+                    "TP": 15894,
+                    "n_pred": 17298,
+                    "n_ref": 17064
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_061.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_061.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9292608119634852,
+                    "FN": 6609,
+                    "FP": 12880,
+                    "IoU": 0.867868499020319,
+                    "TN": 7454679,
+                    "TP": 128008,
+                    "n_pred": 140888,
+                    "n_ref": 134617
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_064.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_064.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5203039035892062,
+                    "FN": 582,
+                    "FP": 1249,
+                    "IoU": 0.351628895184136,
+                    "TN": 8910072,
+                    "TP": 993,
+                    "n_pred": 2242,
+                    "n_ref": 1575
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_066.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_066.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7707795560144554,
+                    "FN": 712,
+                    "FP": 176,
+                    "IoU": 0.6270474590508189,
+                    "TN": 7337651,
+                    "TP": 1493,
+                    "n_pred": 1669,
+                    "n_ref": 2205
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_070.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_070.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6241443683883012,
+                    "FN": 1199,
+                    "FP": 9,
+                    "IoU": 0.45364088647670736,
+                    "TN": 7337821,
+                    "TP": 1003,
+                    "n_pred": 1012,
+                    "n_ref": 2202
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_076.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_076.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9033111374623735,
+                    "FN": 1647,
+                    "FP": 473,
+                    "IoU": 0.8236712966813607,
+                    "TN": 8376585,
+                    "TP": 9903,
+                    "n_pred": 10376,
+                    "n_ref": 11550
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_079.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_079.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7030787182479131,
+                    "FN": 3728,
+                    "FP": 2888,
+                    "IoU": 0.5421136410824279,
+                    "TN": 7063439,
+                    "TP": 7833,
+                    "n_pred": 10721,
+                    "n_ref": 11561
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_087.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_087.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9281231320980275,
+                    "FN": 710,
+                    "FP": 252,
+                    "IoU": 0.8658859612435522,
+                    "TN": 7332859,
+                    "TP": 6211,
+                    "n_pred": 6463,
+                    "n_ref": 6921
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/ens/ABC/INSTANCE_089.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset003_INSTANCE/gt_segmentations/INSTANCE_089.nii.gz"
+        }
+    ]
+}

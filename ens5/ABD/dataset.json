@@ -1,0 +1,15 @@
+{
+    "channel_names": {
+        "0": "CT"
+    },
+    "labels": {
+        "background": 0,
+        "ICH": 1
+    },
+    "numTraining": 100,
+    "file_ending": ".nii.gz",
+    "description": "INSTANCE 2022 MICCAI challenge. 100 NCCT volumes from Peking University Shougang Hospital, labelled by 10 radiologists. Mixed SDH/EDH/IVH/IPH/SAH, single foreground class.",
+    "reference": "https://instance.grand-challenge.org/",
+    "licence": "see challenge Dataset page",
+    "citation": "arXiv:2301.03281 ; doi:10.1109/JBHI.2021.3103850"
+}

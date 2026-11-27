@@ -1,0 +1,902 @@
+[
+  {
+    "case": "INSTANCE_001",
+    "lesion_dist_median_mm": 17.4,
+    "spacing": [
+      0.446,
+      0.446,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_002",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_003",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_004",
+    "lesion_dist_median_mm": 5.61,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_005",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_006",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.456,
+      0.456,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_007",
+    "lesion_dist_median_mm": 4.63,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_008",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.5,
+      0.5,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_009",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.459,
+      0.459,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_010",
+    "lesion_dist_median_mm": 19.01,
+    "spacing": [
+      0.461,
+      0.461,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_011",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_012",
+    "lesion_dist_median_mm": 10.81,
+    "spacing": [
+      0.457,
+      0.457,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_013",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.382,
+      0.382,
+      4.643
+    ]
+  },
+  {
+    "case": "INSTANCE_014",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.377,
+      0.377,
+      4.973
+    ]
+  },
+  {
+    "case": "INSTANCE_015",
+    "lesion_dist_median_mm": 12.21,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_016",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_017",
+    "lesion_dist_median_mm": 16.95,
+    "spacing": [
+      0.517,
+      0.517,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_018",
+    "lesion_dist_median_mm": 5.28,
+    "spacing": [
+      0.418,
+      0.418,
+      5.053
+    ]
+  },
+  {
+    "case": "INSTANCE_019",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.507,
+      0.507,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_020",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_021",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_022",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_023",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.397,
+      0.397,
+      5.435
+    ]
+  },
+  {
+    "case": "INSTANCE_024",
+    "lesion_dist_median_mm": 2.14,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_025",
+    "lesion_dist_median_mm": 10.2,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_026",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.439,
+      0.439,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_027",
+    "lesion_dist_median_mm": 16.35,
+    "spacing": [
+      0.454,
+      0.454,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_028",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.425,
+      0.425,
+      4.419
+    ]
+  },
+  {
+    "case": "INSTANCE_029",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_030",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.456,
+      0.456,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_031",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.371,
+      0.371,
+      4.397
+    ]
+  },
+  {
+    "case": "INSTANCE_032",
+    "lesion_dist_median_mm": 19.84,
+    "spacing": [
+      0.441,
+      0.441,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_033",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.413,
+      0.413,
+      4.622
+    ]
+  },
+  {
+    "case": "INSTANCE_034",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_035",
+    "lesion_dist_median_mm": 18.37,
+    "spacing": [
+      0.406,
+      0.406,
+      4.672
+    ]
+  },
+  {
+    "case": "INSTANCE_036",
+    "lesion_dist_median_mm": 17.99,
+    "spacing": [
+      0.421,
+      0.421,
+      5.029
+    ]
+  },
+  {
+    "case": "INSTANCE_037",
+    "lesion_dist_median_mm": 17.94,
+    "spacing": [
+      0.461,
+      0.461,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_038",
+    "lesion_dist_median_mm": 12.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_039",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_040",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_041",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_042",
+    "lesion_dist_median_mm": 13.28,
+    "spacing": [
+      0.488,
+      0.488,
+      4.828
+    ]
+  },
+  {
+    "case": "INSTANCE_043",
+    "lesion_dist_median_mm": 18.76,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_044",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.476,
+      0.476,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_045",
+    "lesion_dist_median_mm": 13.2,
+    "spacing": [
+      0.454,
+      0.454,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_046",
+    "lesion_dist_median_mm": 10.97,
+    "spacing": [
+      0.441,
+      0.441,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_047",
+    "lesion_dist_median_mm": 16.8,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_048",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.411,
+      0.411,
+      5.101
+    ]
+  },
+  {
+    "case": "INSTANCE_049",
+    "lesion_dist_median_mm": 15.34,
+    "spacing": [
+      0.412,
+      0.412,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_050",
+    "lesion_dist_median_mm": 7.09,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_051",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_052",
+    "lesion_dist_median_mm": 5.39,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_053",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.482,
+      0.482,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_054",
+    "lesion_dist_median_mm": 10.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_055",
+    "lesion_dist_median_mm": 17.21,
+    "spacing": [
+      0.544,
+      0.544,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_056",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.412,
+      0.412,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_057",
+    "lesion_dist_median_mm": 16.61,
+    "spacing": [
+      0.476,
+      0.476,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_058",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_059",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_060",
+    "lesion_dist_median_mm": 10.96,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_061",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_062",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_063",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_064",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.404,
+      0.404,
+      4.464
+    ]
+  },
+  {
+    "case": "INSTANCE_065",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_066",
+    "lesion_dist_median_mm": 14.46,
+    "spacing": [
+      0.446,
+      0.446,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_067",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.41,
+      0.41,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_068",
+    "lesion_dist_median_mm": 18.71,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_069",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.5,
+      0.5,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_070",
+    "lesion_dist_median_mm": 15.88,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_071",
+    "lesion_dist_median_mm": 15.9,
+    "spacing": [
+      0.463,
+      0.463,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_072",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_073",
+    "lesion_dist_median_mm": 16.56,
+    "spacing": [
+      0.451,
+      0.451,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_074",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.471,
+      0.471,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_075",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.42,
+      0.42,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_076",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_077",
+    "lesion_dist_median_mm": 5.39,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_078",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_079",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_080",
+    "lesion_dist_median_mm": 10.2,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_081",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.451,
+      0.451,
+      4.464
+    ]
+  },
+  {
+    "case": "INSTANCE_082",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.45,
+      0.45,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_083",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.599,
+      0.599,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_084",
+    "lesion_dist_median_mm": 4.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_085",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.468,
+      0.468,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_086",
+    "lesion_dist_median_mm": 15.0,
+    "spacing": [
+      0.379,
+      0.379,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_087",
+    "lesion_dist_median_mm": 10.93,
+    "spacing": [
+      0.395,
+      0.395,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_088",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_089",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_090",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.451,
+      0.451,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_091",
+    "lesion_dist_median_mm": 3.28,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_092",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.429,
+      0.429,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_093",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_094",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.43,
+      0.43,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_095",
+    "lesion_dist_median_mm": 6.83,
+    "spacing": [
+      0.488,
+      0.488,
+      4.848
+    ]
+  },
+  {
+    "case": "INSTANCE_096",
+    "lesion_dist_median_mm": 3.09,
+    "spacing": [
+      0.483,
+      0.483,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_097",
+    "lesion_dist_median_mm": 13.36,
+    "spacing": [
+      0.402,
+      0.402,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_098",
+    "lesion_dist_median_mm": 4.14,
+    "spacing": [
+      0.488,
+      0.488,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_099",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.512,
+      0.512,
+      5.0
+    ]
+  },
+  {
+    "case": "INSTANCE_100",
+    "lesion_dist_median_mm": 20.0,
+    "spacing": [
+      0.434,
+      0.434,
+      5.0
+    ]
+  }
+]

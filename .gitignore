@@ -1,0 +1,38 @@
+# 資料與權重一律不進版控
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+raw_download/
+_archive_results/
+rsna_sdh_batch1/
+rsna_normals/
+rsna_normals2/
+rsna_normals_test/
+*.nii
+*.nii.gz
+*.dcm
+*.npz
+*.npy
+*.pth
+*.b2nd
+*.pkl
+
+# 病人相關輸出
+看*/
+醫師裁決/
+校準對照/
+
+# 環境
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 補漏
+*.zip
+debug_out/
+debug_prob/
+BHSD/label*
+failure_cases.png
+rsna_sdh_balanced/
+thr_test/
