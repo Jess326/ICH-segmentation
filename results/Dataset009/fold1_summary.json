@@ -1,0 +1,666 @@
+{
+    "foreground_mean": {
+        "Dice": 0.4399230107651846,
+        "FN": 3568.8,
+        "FP": 1267.25,
+        "IoU": 0.3720106041526113,
+        "TN": 8330051.3,
+        "TP": 7845.45,
+        "n_pred": 9112.7,
+        "n_ref": 11414.25
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.4399230107651846,
+            "FN": 3568.8,
+            "FP": 1267.25,
+            "IoU": 0.3720106041526113,
+            "TN": 8330051.3,
+            "TP": 7845.45,
+            "n_pred": 9112.7,
+            "n_ref": 11414.25
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.19969278033794163,
+                    "FN": 68,
+                    "FP": 974,
+                    "IoU": 0.11092150170648464,
+                    "TN": 7601004,
+                    "TP": 130,
+                    "n_pred": 1104,
+                    "n_ref": 198
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_001.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_001.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6927490871152843,
+                    "FN": 1050,
+                    "FP": 128,
+                    "IoU": 0.529928172386273,
+                    "TN": 8910390,
+                    "TP": 1328,
+                    "n_pred": 1456,
+                    "n_ref": 2378
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_003.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_003.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4856356442456563,
+                    "FN": 5432,
+                    "FP": 548,
+                    "IoU": 0.32068612972850163,
+                    "TN": 8904093,
+                    "TP": 2823,
+                    "n_pred": 3371,
+                    "n_ref": 8255
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_007.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_007.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9300699300699301,
+                    "FN": 317,
+                    "FP": 763,
+                    "IoU": 0.869281045751634,
+                    "TN": 9428922,
+                    "TP": 7182,
+                    "n_pred": 7945,
+                    "n_ref": 7499
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_009.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_009.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.4880644233534656,
+                    "FN": 5953,
+                    "FP": 1167,
+                    "IoU": 0.32280768499143997,
+                    "TN": 7591662,
+                    "TP": 3394,
+                    "n_pred": 4561,
+                    "n_ref": 9347
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_018.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_018.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.735191637630662,
+                    "FN": 170,
+                    "FP": 1350,
+                    "IoU": 0.581267217630854,
+                    "TN": 8384978,
+                    "TP": 2110,
+                    "n_pred": 3460,
+                    "n_ref": 2280
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_027.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.911099495670109,
+                    "FN": 2813,
+                    "FP": 3480,
+                    "IoU": 0.8367151011935652,
+                    "TN": 7563636,
+                    "TP": 32247,
+                    "n_pred": 35727,
+                    "n_ref": 35060
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_031.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_031.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7975090814737935,
+                    "FN": 1608,
+                    "FP": 343,
+                    "IoU": 0.6632142240635249,
+                    "TN": 7334239,
+                    "TP": 3842,
+                    "n_pred": 4185,
+                    "n_ref": 5450
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_038.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_038.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9370821189782274,
+                    "FN": 679,
+                    "FP": 789,
+                    "IoU": 0.8816129032258064,
+                    "TN": 7589776,
+                    "TP": 10932,
+                    "n_pred": 11721,
+                    "n_ref": 11611
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_040.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_040.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8007075471698113,
+                    "FN": 35,
+                    "FP": 641,
+                    "IoU": 0.6676499508357916,
+                    "TN": 8124430,
+                    "TP": 1358,
+                    "n_pred": 1999,
+                    "n_ref": 1393
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_046.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_046.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7759501825209362,
+                    "FN": 23174,
+                    "FP": 2911,
+                    "IoU": 0.6339204266367272,
+                    "TN": 7268777,
+                    "TP": 45170,
+                    "n_pred": 48081,
+                    "n_ref": 68344
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_047.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_047.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9234539186775761,
+                    "FN": 689,
+                    "FP": 1154,
+                    "IoU": 0.8577932098765432,
+                    "TN": 6278496,
+                    "TP": 11117,
+                    "n_pred": 12271,
+                    "n_ref": 11806
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_048.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_048.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9220850180308163,
+                    "FN": 185,
+                    "FP": 528,
+                    "IoU": 0.855433901054339,
+                    "TN": 6810812,
+                    "TP": 4219,
+                    "n_pred": 4747,
+                    "n_ref": 4404
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_051.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_051.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47296238244514105,
+                    "FN": 2464,
+                    "FP": 226,
+                    "IoU": 0.3097254298178086,
+                    "TN": 9171143,
+                    "TP": 1207,
+                    "n_pred": 1433,
+                    "n_ref": 3671
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_053.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_053.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7988453357642054,
+                    "FN": 186,
+                    "FP": 1138,
+                    "IoU": 0.6650645079686314,
+                    "TN": 8646799,
+                    "TP": 2629,
+                    "n_pred": 3767,
+                    "n_ref": 2815
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_055.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_055.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8720127456186936,
+                    "FN": 158,
+                    "FP": 324,
+                    "IoU": 0.7730696798493408,
+                    "TN": 7337908,
+                    "TP": 1642,
+                    "n_pred": 1966,
+                    "n_ref": 1800
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_058.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_058.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9427968730611739,
+                    "FN": 6207,
+                    "FP": 708,
+                    "IoU": 0.8917840375586854,
+                    "TN": 7538276,
+                    "TP": 56985,
+                    "n_pred": 57693,
+                    "n_ref": 63192
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_072.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_072.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5913126415769185,
+                    "FN": 87413,
+                    "FP": 15425,
+                    "IoU": 0.4197614453208752,
+                    "TN": 7162798,
+                    "TP": 74396,
+                    "n_pred": 89821,
+                    "n_ref": 161809
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_077.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_077.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7802236609770453,
+                    "FN": 1247,
+                    "FP": 620,
+                    "IoU": 0.6396448562053657,
+                    "TN": 10480579,
+                    "TP": 3314,
+                    "n_pred": 3934,
+                    "n_ref": 4561
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_088.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_088.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8999378612988872,
+                    "FN": 2904,
+                    "FP": 7724,
+                    "IoU": 0.8180791153865904,
+                    "TN": 8330187,
+                    "TP": 47793,
+                    "n_pred": 55517,
+                    "n_ref": 50697
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/INSTANCE_093.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/INSTANCE_093.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 276,
+                    "IoU": 0.0,
+                    "TN": 8388332,
+                    "TP": 0,
+                    "n_pred": 276,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_002.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_002.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 185,
+                    "IoU": 0.0,
+                    "TN": 7339847,
+                    "TP": 0,
+                    "n_pred": 185,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_007.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_007.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 629,
+                    "IoU": 0.0,
+                    "TN": 8387979,
+                    "TP": 0,
+                    "n_pred": 629,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_012.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_012.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 344,
+                    "IoU": 0.0,
+                    "TN": 9436840,
+                    "TP": 0,
+                    "n_pred": 344,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_017.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_017.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 81,
+                    "IoU": 0.0,
+                    "TN": 9961391,
+                    "TP": 0,
+                    "n_pred": 81,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_022.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_022.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 5252,
+                    "IoU": 0.0,
+                    "TN": 8383356,
+                    "TP": 0,
+                    "n_pred": 5252,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_027.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_027.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 47,
+                    "IoU": 0.0,
+                    "TN": 8650705,
+                    "TP": 0,
+                    "n_pred": 47,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_032.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_032.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 397,
+                    "IoU": 0.0,
+                    "TN": 9436787,
+                    "TP": 0,
+                    "n_pred": 397,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_037.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_037.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 8126464,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_042.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_042.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 8388608,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_047.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_047.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 11,
+                    "IoU": 0.0,
+                    "TN": 8388597,
+                    "TP": 0,
+                    "n_pred": 11,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_052.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_052.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 912,
+                    "IoU": 0.0,
+                    "TN": 8649840,
+                    "TP": 0,
+                    "n_pred": 912,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_057.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_057.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 636,
+                    "IoU": 0.0,
+                    "TN": 8387972,
+                    "TP": 0,
+                    "n_pred": 636,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_062.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_062.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 8388608,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_067.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_067.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 54,
+                    "IoU": 0.0,
+                    "TN": 8912842,
+                    "TP": 0,
+                    "n_pred": 54,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_072.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_072.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 838,
+                    "IoU": 0.0,
+                    "TN": 8387770,
+                    "TP": 0,
+                    "n_pred": 838,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_077.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_077.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 8388608,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_082.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_082.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 10485760,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_087.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_087.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 0,
+                    "FP": 87,
+                    "IoU": 0.0,
+                    "TN": 8388521,
+                    "TP": 0,
+                    "n_pred": 87,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_092.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_092.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": NaN,
+                    "FN": 0,
+                    "FP": 0,
+                    "IoU": NaN,
+                    "TN": 7864320,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 0
+                }
+            },
+            "prediction_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_results/Dataset009_INSTANCE_NORM/nnUNetTrainer_250epochs__nnUNetPlans__3d_fullres/fold_1/validation/NORM_097.nii.gz",
+            "reference_file": "/home/eng/\u684c\u9762/ich-seg/nnUNet_preprocessed/Dataset009_INSTANCE_NORM/gt_segmentations/NORM_097.nii.gz"
+        }
+    ]
+}
